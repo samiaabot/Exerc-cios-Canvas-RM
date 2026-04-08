@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formas</title>
+</head>
+<body>
+    <canvas id="quadro" width="1200" height="600"></canvas>
+   <script>
+    let canvas = document.getElementById("quadro");
+    let ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.strokeStyle = "#f00";
+    ctx.fillStyle = "#f00";
+    ctx.lineWidth = 2;
+    ctx.moveTo(20,20);
+    ctx.lineTo(80,120);
+    ctx.lineTo(20,120);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.strokeStyle = "#00f";
+    ctx.arc(80,200,40,0,Math.PI*2,true);
+    ctx.stroke();
+    ctx.fill();
+
+     ctx.strokeStyle = "#000";
+     ctx.fillStyle = "rgba(0,255,0,0.4)";
+     ctx.strokeRect(100,20,204,74);
+     ctx.fillRect(100,20,204,74);
+
+      ctx.strokeStyle = "#000";
+     ctx.fillStyle = "rgba(0,255,0,0.4)";
+     ctx.strokeRect(500,300,60,60);
+     ctx.fillRect(500,300,60,60);
+
+      ctx.beginPath();
+    ctx.strokeStyle = "#f00";
+    ctx.fillStyle = "#f00";
+    ctx.lineWidth = 2;
+    ctx.moveTo(300,300);
+    ctx.lineTo(200,100);
+    ctx.lineTo(130,300);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.strokeStyle = "#f00";
+    ctx.fillStyle = "#f00";
+    ctx.lineWidth = 2;
+    ctx.moveTo(100,400);
+    ctx.lineTo(200,500);
+    ctx.lineTo(90,600);
+    ctx.lineTo(30,600);
+    ctx.lineTo(1,500);
+    ctx.lineTo(100,400);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.fill();
+
+
+   </script>
+</body>
+</html>

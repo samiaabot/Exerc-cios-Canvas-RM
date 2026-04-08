@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova sombra</title>
+</head>
+<body>
+    <canvas id="quadro" width="600" height="300"></canvas>
+    <button id="aumentarsombra" onclick="aumenta()">Aumentar sombra</button>
+    <button id="diminuirsombra" onclick="diminui()">Diminuir sombra</button>
+   <script>
+    let canvas = document.getElementById("quadro");
+    let ctx = canvas.getContext("2d");
+
+
+    ctx.fillStyle = "#0f0";
+    ctx.shadowColor = "#000";
+
+    ctx.shadowOffsetX = 20;
+    ctx.shadowOffsetY = 20;
+
+    ctx.shadowBlur = 15;
+
+    ctx.fillRect(40,20,290,150);
+
+    function aumenta(){
+        ctx.clearRect(0,0,600,300)
+        
+   ctx.shadowOffsetX += 5;
+    ctx.shadowOffsetY += 5;
+    ctx.fillRect(40,20,290,150);
+
+    }
+
+    function diminui(){
+        ctx.clearRect(0,0,600,300)
+        
+    ctx.shadowOffsetX -= 5;
+    ctx.shadowOffsetY -= 5;
+    ctx.fillRect(40,20,290,150);
+
+    }
+   </script>
+</body>
+</html>
