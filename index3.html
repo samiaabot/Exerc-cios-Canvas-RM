@@ -6,14 +6,20 @@
     <title>Estrela</title>
 </head>
 <body>
-    <canvas id="quadro" width="1200" height="600"></canvas>
+    <canvas id="quadro" width="300" height="600"></canvas>
+    <button id="botao" onclick="estrela(200, 140)">Desenhar estrela</button>
    <script>
     let canvas = document.getElementById("quadro");
     let ctx = canvas.getContext("2d");
 
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    function estrela(x,y){
+        ctx.translate(x, y);
       ctx.beginPath();
-    ctx.strokeStyle = "#f00";
-    ctx.fillStyle = "#f00";
+    ctx.strokeStyle = "#F00";
+    ctx.fillStyle = "#F00";
     ctx.lineWidth = 2;
     ctx.moveTo(100,30);
     ctx.lineTo(110,100);
@@ -28,9 +34,8 @@
     ctx.closePath();
     ctx.stroke();
     ctx.fill();
-
+}
   
-    
 
 
    </script>
